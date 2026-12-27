@@ -1,0 +1,7 @@
+# Binarios generados por `go build`
+/logs
+/logs.exe
+/examples/basic/basic
+/examples/basic/basic.exe
+/dist/
+coverage.out
